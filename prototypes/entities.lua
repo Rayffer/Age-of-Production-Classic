@@ -2786,7 +2786,7 @@ data:extend {{
         },
         impact_category = "metal",
         open_sound = sounds.machine_open,
-    close_sound = sounds.machine_close,
+        close_sound = sounds.machine_close,
         energy_usage = "50MW",
         heating_energy = "1000kW",
         module_slots = 10,
@@ -2794,7 +2794,7 @@ data:extend {{
         allowed_effects = {"consumption", "speed", "productivity", "pollution", "quality"},
         effect_receiver = {
           base_effect = {
-            quality = 5
+            quality = 0.5
           }
         },
         graphics_set = {
