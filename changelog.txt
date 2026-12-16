@@ -1,4 +1,19 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.8.8
+Date: 2026-12-16
+
+  Changes:
+    - Added support for mirroring compatible machines.
+    - Updated Maraxsis compatibility. Both hydraulic plants are now retained, with shared recipe access.
+    - Added Maraxsis recipes to the Atomic Enricher and Mineral Synthesizer.
+    - Updated and expanded Space Age Galore recipe compatibility without overwriting existing recipe categories.
+    - Updated Polish and Brazilian Portuguese translations.
+
+  Fixes:
+    - Fixed unintended quality bonuses on the Salvager and Electromechanic Facility.
+    - Avoided errors when optional Space Age Galore recipes or Maraxsis machine variants are absent.
+
+---------------------------------------------------------------------------------------------------
 Version: 1.8.7
 Date: 2026-10-20
 
