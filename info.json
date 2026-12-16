@@ -1,6 +1,6 @@
 {
   "name": "Age-of-Production-Classic",
-  "version": "1.9.8",
+  "version": "1.9.9",
   "title": "Age of Production (Classic)",
   "author": "AndreusAxolotl",
   "homepage": "https://github.com/AndreusAxolotl/Age-of-Production",
@@ -10,7 +10,7 @@
     "base >= 2.0.41",
     "space-age >= 2.0.41",
     "PlanetsLib",
-    "Age-of-Production-Graphics-Classic = 1.9.3",
+    "Age-of-Production-Graphics-Classic = 1.9.4",
     "? foundry-restructuring",
     "? space_age_galore",
     "? early-agriculture",
